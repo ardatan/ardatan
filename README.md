@@ -24,6 +24,10 @@ On the runtime side, feTS is a TypeScript HTTP framework with end-to-end type sa
 | [whatwg-node](https://github.com/ardatan/whatwg-node) | Helper packages for building platform-agnostic apps and libraries despite the lack of WHATWG support in Node.js. |
 | [schema-stitching](https://github.com/ardatan/schema-stitching) | Examples and guide for combining any kind of GraphQL APIs into one larger API. |
 
+## Open source & collaboration
+
+These projects are developed in the open, and sponsorships are very welcome. I'm currently open to job opportunities. If you use any of these projects or have a use case, feel free to reach out; I'm happy to exchange ideas and help where I can. Sponsor me on [GitHub Sponsors](https://github.com/sponsors/ardatan).
+
 ## Links
 
 - Website: [ardatanrikulu.com](https://ardatanrikulu.com)
