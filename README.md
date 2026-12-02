@@ -52,6 +52,6 @@ If you're using any of my projects, I'd love to hear about your use cases, excha
 
 ## Find me elsewhere
 
-- Website: [ardatanrikulu.com](https://ardatanrikulu.com)
+- Email: [ardatanrikulu@gmail.com](mailto:ardatanrikulu@gmail.com)
 - LinkedIn: [linkedin.com/in/ardatan](https://www.linkedin.com/in/ardatan)
 - X: [@ardatanrikulu](https://x.com/ardatanrikulu)
