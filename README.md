@@ -1,6 +1,6 @@
 # Hi, I'm Arda 👋
 
-I'm a software developer working with TypeScript, JavaScript, Rust and GraphQL, based in Karşıyaka, İzmir. In open source I build GraphQL tooling, federation and platform-agnostic HTTP libraries.
+I'm a software developer working with TypeScript, JavaScript, Rust and GraphQL. Based in Izmir, Turkey, I build open-source GraphQL tooling, federation and platform-agnostic HTTP libraries.
 
 ## Featured projects
 
