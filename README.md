@@ -1,6 +1,6 @@
 # Hi, I'm Arda 👋
 
-I'm a software engineer and open-source maintainer based in Izmir, Turkey, with over 10 years of experience in API infrastructure, runtime systems, distributed architectures and performance engineering.
+I'm a software engineer and open-source maintainer based in Izmir, Turkey, with over 10 years of experience in API infrastructure, runtime systems and distributed architectures.
 
 I specialize in GraphQL infrastructure, federation and execution engines, building open-source software primarily in TypeScript and Rust.
 
