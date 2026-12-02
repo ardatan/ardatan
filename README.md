@@ -4,6 +4,10 @@ I'm a software engineer working with TypeScript, JavaScript, Rust and GraphQL. B
 
 ## About / What I work on
 
+On the GraphQL side, GraphQL Tools helps you build, stitch and mock schemas from SDL. GraphQL Mesh brings REST, OpenAPI, SOAP, gRPC and other API sources into a single GraphQL federation, and Schema Stitching is a classic way to combine several GraphQL APIs into one.
+
+On the runtime side, feTS is a TypeScript HTTP framework with end-to-end type safety. whatwg-node provides the core packages that work around Node.js's missing WHATWG support, which is what lets libraries such as GraphQL Yoga and Hive Gateway run on Node.js, Deno, Bun, edge runtimes and browsers.
+
 - **Creator** of [GraphQL Mesh](https://github.com/ardatan/graphql-mesh), [feTS](https://github.com/ardatan/feTS) and [whatwg-node](https://github.com/ardatan/whatwg-node).
 - **Maintainer** of [GraphQL Tools](https://github.com/ardatan/graphql-tools) and [GraphQL Schema Stitching](https://github.com/ardatan/schema-stitching).
 - **Contributor** to [GraphQL Yoga](https://github.com/graphql-hive/graphql-yoga) and [Hive Gateway](https://github.com/graphql-hive/gateway).
