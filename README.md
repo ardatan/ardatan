@@ -38,7 +38,7 @@ I've also played a key role in building and maintaining several projects in the 
 
 ## Conference talks
 
-- **GraphQLConf 2023** - GraphQL Mesh - A Federated Gateway for Any API Protocol - GraphQL, OpenAPI, gRPC and More
+- **GraphQLConf 2023** — GraphQL Mesh - A Federated Gateway for Any API Protocol - GraphQL, OpenAPI, gRPC and More
 - **GraphQLConf 2025** — Workshop: Unleash the Power of Federation with Hive Gateway 
 - **GraphQLConf 2026** — Was it worth it? Lessons from implementing two GraphQL Routers — JS and Rust
 
