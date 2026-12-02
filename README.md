@@ -1,22 +1,22 @@
-# Merhaba, ben Arda 👋
+# Hi, I'm Arda 👋
 
-TypeScript, JavaScript, Rust ve GraphQL ile çalışan bir yazılım geliştiriciyim. Karşıyaka, İzmir'de yaşıyorum. Açık kaynakta GraphQL ekosistemi, federasyon ve platformdan bağımsız HTTP araçları üzerine geliştirme yapıyorum.
+I'm a software developer working with TypeScript, JavaScript, Rust and GraphQL, based in Karşıyaka, İzmir. In open source I build GraphQL tooling, federation and platform-agnostic HTTP libraries.
 
-## Öne çıkan projeler
+## Featured projects
 
-| Proje | Açıklama |
+| Project | Description |
 | --- | --- |
-| [graphql-tools](https://github.com/ardatan/graphql-tools) | GraphQL şemalarını SDL-first yaklaşımla oluşturmak, birleştirmek (stitching) ve mock'lamak için yardımcı kütüphane. |
-| [graphql-mesh](https://github.com/ardatan/graphql-mesh) | REST, OpenAPI, SOAP, gRPC gibi farklı API'ler için GraphQL Federation framework'ü. |
-| [Hive Gateway](https://github.com/graphql-hive/gateway) | Federation Gateway veya Proxy Gateway olarak çalışabilen GraphQL gateway (JS). |
-| [Hive Router](https://github.com/graphql-hive/router) | Rust ile yazılmış, açık kaynak (MIT) GraphQL Federation router'ı. |
-| [feTS](https://github.com/ardatan/feTS) | Uçtan uca tip güvenliği odaklı TypeScript HTTP framework'ü. |
-| [whatwg-node](https://github.com/ardatan/whatwg-node) | Node.js'teki WHATWG eksikliğini aşarak platformdan bağımsız uygulama ve kütüphane yazmaya yarayan paketler. |
-| [schema-stitching](https://github.com/ardatan/schema-stitching) | Farklı GraphQL API'lerini tek bir API altında birleştirme örnekleri ve rehberi. |
+| [graphql-tools](https://github.com/ardatan/graphql-tools) | Utility library to build, stitch and mock GraphQL schemas in the SDL-first approach. |
+| [graphql-mesh](https://github.com/ardatan/graphql-mesh) | GraphQL Federation framework for any API service, such as REST, OpenAPI, SOAP, gRPC and more. |
+| [Hive Gateway](https://github.com/graphql-hive/gateway) | GraphQL gateway (JS) that can act as a Federation Gateway or a Proxy Gateway for any GraphQL service. |
+| [Hive Router](https://github.com/graphql-hive/router) | Open-source (MIT) GraphQL Federation router built with Rust. |
+| [feTS](https://github.com/ardatan/feTS) | TypeScript HTTP framework focused on end-to-end type safety. |
+| [whatwg-node](https://github.com/ardatan/whatwg-node) | Helper packages for building platform-agnostic apps and libraries despite the lack of WHATWG support in Node.js. |
+| [schema-stitching](https://github.com/ardatan/schema-stitching) | Examples and guide for combining any kind of GraphQL APIs into one larger API. |
 
-## Bağlantılar
+## Links
 
-- Web sitesi: [ardatanrikulu.com](https://ardatanrikulu.com)
+- Website: [ardatanrikulu.com](https://ardatanrikulu.com)
 - GitHub: [@ardatan](https://github.com/ardatan)
 - LinkedIn: [linkedin.com/in/ardatan](https://www.linkedin.com/in/ardatan)
 - X: [@ardatanrikulu](https://x.com/ardatanrikulu)
