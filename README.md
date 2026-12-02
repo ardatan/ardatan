@@ -1,6 +1,12 @@
 # Hi, I'm Arda 👋
 
-I'm a software developer working with TypeScript, JavaScript, Rust and GraphQL. Based in Izmir, Turkey, I build open-source GraphQL tooling, federation and platform-agnostic HTTP libraries.
+I'm a software engineer working with TypeScript, JavaScript, Rust and GraphQL. Based in Izmir, Turkey, I build open-source GraphQL tooling, federation and platform-agnostic HTTP libraries.
+
+## About / What I work on
+
+- **Creator** of [GraphQL Mesh](https://github.com/ardatan/graphql-mesh), [feTS](https://github.com/ardatan/feTS) and [whatwg-node](https://github.com/ardatan/whatwg-node).
+- **Maintainer** of [GraphQL Tools](https://github.com/ardatan/graphql-tools) and [GraphQL Schema Stitching](https://github.com/ardatan/schema-stitching).
+- **Contributor** to [GraphQL Yoga](https://github.com/graphql-hive/graphql-yoga) and [Hive Gateway](https://github.com/graphql-hive/gateway).
 
 ## Featured projects
 
