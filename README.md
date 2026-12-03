@@ -26,6 +26,9 @@ I've also played a key role in building and maintaining several projects in the 
 | [Hive Gateway](https://github.com/graphql-hive/gateway) | Created and led the development of the TypeScript-based GraphQL federation gateway |
 | [Hive Router](https://github.com/graphql-hive/router) | Core engineering contributions to the Rust-based federation router, focusing on execution, performance, security and reliability |
 | [GraphQL Scalars](https://github.com/graphql-hive/graphql-scalars) | Former core maintainer |
+| [Envelop](https://github.com/graphql-hive/envelop) | Lightweight plugin system for the GraphQL execution layer |
+| [SOFA](https://github.com/graphql-hive/SOFA) | Generates RESTful APIs from a GraphQL server |
+| [GraphQL Config](https://github.com/graphql-hive/graphql-config) | Shared configuration for GraphQL tools, editors and IDEs |
 
 ## Engineering interests
 
