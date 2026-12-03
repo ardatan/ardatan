@@ -44,6 +44,7 @@ I've also played a key role in building and maintaining several projects in the 
 - **GraphQLConf 2023** — GraphQL Mesh - A Federated Gateway for Any API Protocol - GraphQL, OpenAPI, gRPC and More ([Watch](https://www.youtube.com/watch?v=6rcJR1DGWJQ))
 - **GraphQLConf 2025** — Workshop: Unleash the Power of Federation with Hive Gateway ([Watch](https://www.youtube.com/watch?v=1RNzqXBNSzM))
 - **GraphQLConf 2026** — Was it worth it? Lessons from implementing two GraphQL Routers — JS and Rust ([Watch](https://www.youtube.com/watch?v=9dEJiAfJeGA))
+- [Speaker profile on GraphQLConf](https://graphql.org/conf/2026/speakers/ardatanrikulu/)
 
 ## Sponsorship & collaboration
 
