@@ -10,7 +10,7 @@ I create, maintain and contribute to open-source libraries and infrastructure us
 
 | Project | Role | Description |
 | --- | --- | --- |
-| [GraphQL Mesh](https://graphql-mesh.dev) | Creator & Core Maintainer | Any-to-GraphQL federation framework for integrating diverse APIs and data sources |
+| [GraphQL Mesh](https://github.com/ardatan/graphql-mesh) | Creator & Core Maintainer | Any-to-GraphQL federation framework for integrating diverse APIs and data sources |
 | [GraphQL Tools](https://github.com/ardatan/graphql-tools) | Core Maintainer | Foundational GraphQL tooling for schema construction, transformation, delegation and execution |
 | [Schema Stitching](https://github.com/ardatan/schema-stitching) | Core Maintainer | Distributed GraphQL schema composition and execution |
 | [whatwg-node](https://github.com/ardatan/whatwg-node) | Creator & Core Maintainer | Platform-agnostic HTTP infrastructure built around WHATWG Web Standards |
@@ -38,7 +38,7 @@ I've also played a key role in building and maintaining several projects in the 
 
 ## Conference talks
 
-- **GraphQLConf 2023** — GraphQL Mesh - A Federated Gateway for Any API Protocol - GraphQL, OpenAPI, gRPC and More ([Repository](https://github.com/ardatan/graphql-mesh))
+- **GraphQLConf 2023** — GraphQL Mesh - A Federated Gateway for Any API Protocol - GraphQL, OpenAPI, gRPC and More ([Watch](https://www.youtube.com/watch?v=6rcJR1DGWJQ))
 - **GraphQLConf 2025** — Workshop: Unleash the Power of Federation with Hive Gateway ([Watch](https://www.youtube.com/watch?v=1RNzqXBNSzM))
 - **GraphQLConf 2026** — Was it worth it? Lessons from implementing two GraphQL Routers — JS and Rust ([Watch](https://www.youtube.com/watch?v=9dEJiAfJeGA))
 
